@@ -28,7 +28,7 @@ export const profileData: ProfileData = {
   bio: "Specializing in low-latency LLM orchestration, hybrid RAG retrieval architectures, deterministic policy guardrails, and mission-critical full-stack production systems.",
   location: "Mumbai, India",
   email: "rahulkalagadda71@gmail.com",
-  phone: "+91-9022761861",
+  phone: "+91-8520938870",
   linkedin: "https://linkedin.com/in/rahul-kalagadda",
   github: "https://github.com/Rahulkalagadda",
   stats: [
